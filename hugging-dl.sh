@@ -71,7 +71,7 @@ echo "→ Using Huggingface API prefix: $hugging_api_prefix/../$hugging_api_suff
 [[ -z "$path_to_save_model" ]] && path_to_save_model=$(basename "$hugging_url_or_path");
 echo "→ Path to save model files: $path_to_save_model";
 [[ -d "$path_to_save_model" ]] || mkdir -p "$path_to_save_model";
-cd "$output_dir" || {
+cd "$path_to_save_model" || {
     echo "[ERROR] Can't change directory to $path_to_save_model, please check permissions.";
     exit 3;
 }
